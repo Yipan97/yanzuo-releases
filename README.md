@@ -72,16 +72,4 @@ Get-FileHash .\Yanzuo-Setup-x64.exe -Algorithm SHA256
 
 将结果与 [安装程序校验文件](https://github.com/Yipan97/yanzuo-releases/releases/download/updates/Yanzuo-Setup-x64.exe.sha256) 比较。离线包使用对应的 [ZIP 校验文件](https://github.com/Yipan97/yanzuo-releases/releases/download/updates/Yanzuo-Offline-Updates-x64.zip.sha256)。更新包另外由研作内置公钥验证签名与内容摘要。
 
-## 发布附件
 
-每次按同一套版本上传以下 **7 个文件**：
-
-1. `Yanzuo-Setup-x64.exe`
-2. `Yanzuo-Setup-x64.exe.sha256`
-3. `Yanzuo-Offline-Updates-x64.zip`
-4. `Yanzuo-Offline-Updates-x64.zip.sha256`
-5. `Yanzuo.Windows-0.4.3013-full.nupkg`
-6. `releases.win.json`
-7. `releases.win.signed.json`
-
-更新清单仅引用 `0.4.3013` 的完整包。本轮显示版本保持 0.4.3。
